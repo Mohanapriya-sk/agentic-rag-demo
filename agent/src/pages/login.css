@@ -1,0 +1,126 @@
+.login-container {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  font-family: Arial, sans-serif;
+}
+
+/* Left side styling */
+.login-left {
+  flex: 1;
+  background: linear-gradient(135deg, #36c0ff 0%, #26eecf 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.login-left .login-title {
+  margin-top: 20px;
+  color: #fff;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* Right side styling */
+.login-right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff;
+  border-radius: 0 !important; /* reset everything */
+  border-top-left-radius: 40px !important;
+  border-bottom-left-radius: 40px !important;
+}
+
+.login-form-container {
+  width: 600px;
+  height: 680px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.login-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+
+.login-header h2 {
+  color: #36c0ff;
+  margin: 0;
+}
+
+.input {
+  padding: 10px;
+  padding-right: 40px;  /* space for the eye icon */
+  border: 1.5px solid #36c0ff;
+  border-radius: 6px;
+  font-size: 1rem;
+  outline: none;
+  margin-bottom: 20px;
+  width: 270px;
+  box-sizing: border-box; /* keeps width fixed */
+}
+
+
+.button {
+  padding: 13px;
+  width: 170px;
+  border: none;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #36c0ff 0%, #26eecf 100%);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  display: block;
+  margin: 0 auto;
+}
+
+.button:hover {
+  background: linear-gradient(135deg, #36c0ff 0%, #26eecf 100%); /* keep same color */
+  color: white;
+}
+
+.button:focus {
+  outline: none;
+}
+
+
+
+.error {
+  color: red;
+  font-size: 0.9rem;
+}
+
+.demo-info {
+  font-size: 0.8rem;
+  color: #888;
+}
+
+
+button:hover,
+button:active,
+button:focus,
+.agent-list-button:hover,
+.agent-list-button:active,
+.agent-list-button:focus,
+.agent-button:hover,
+.agent-button:active,
+.agent-button:focus {
+  background: linear-gradient(135deg, #36c0ff 0%, #26eecf 100%) !important;
+  color: #fff !important;
+  outline: none;
+  border: none;
+}
+
+

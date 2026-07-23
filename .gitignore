@@ -1,0 +1,62 @@
+# ─── Environment & Secrets ───────────────────────────────────────────────────
+.env
+.env.local
+.env.production
+*.env
+
+# ─── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+env/
+
+# ─── Oracle Wallet (contains private TLS certificates) ───────────────────────
+Wallet_AGENTDB/
+wallet/
+*.p12
+*.sso
+*.ora
+cwallet.sso
+ewallet.p12
+tnsnames.ora
+sqlnet.ora
+
+# ─── Logs & Temp ─────────────────────────────────────────────────────────────
+agentapi/logs/
+agentapi/tmp/docs_content.txt
+*.log
+
+# ─── Generated Documents (may contain proprietary content) ───────────────────
+*.docx
+*.pdf
+
+# ─── Node / React ────────────────────────────────────────────────────────────
+node_modules/
+agent/build/
+agent/.env
+agent/.env.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ─── Backup / legacy files (not part of public codebase) ────────────────────
+agentapi/*_old.py
+agentapi/*_bkp.py
+agentapi/updated_rag_py_*.py
+
+# ─── IDE & OS ─────────────────────────────────────────────────────────────────
+.DS_Store
+.idea/
+.vscode/
+Thumbs.db
+
+# ─── Pinecone / Data (may contain patient health data) ───────────────────────
+agentapi/data/full_text_*.json
+agentapi/data/agents_test_data.json
